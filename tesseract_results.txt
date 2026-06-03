@@ -1,0 +1,114 @@
+RESULTADOS — Tesseract OCR
+Pipeline: deteccao banda azul Mercosul + contornos geometricos
+Pre-proc: bilateral filter → isolamento area texto → CLAHE → Otsu → abertura morfologica
+=======================================================
+
+Arquivo   : 1.JPG
+Texto OCR : (nao reconhecido)
+Gabarito  : TYL3X75
+Resultado : INCORRETO
+-------------------------------------------------------
+Arquivo   : 2.JPG
+Texto OCR : (nao reconhecido)
+Gabarito  : ABP8Q89
+Resultado : INCORRETO
+-------------------------------------------------------
+Arquivo   : 3.JPG
+Texto OCR : (nao reconhecido)
+Gabarito  : UHK5055
+Resultado : INCORRETO
+-------------------------------------------------------
+Arquivo   : 4.JPG
+Texto OCR : (nao reconhecido)
+Gabarito  : IFA1T95
+Resultado : INCORRETO
+-------------------------------------------------------
+Arquivo   : 5.JPG
+Texto OCR : SR
+Gabarito  : NEV1C08
+Resultado : INCORRETO
+-------------------------------------------------------
+Arquivo   : 6.JPG
+Texto OCR : (nao reconhecido)
+Gabarito  : IYZ2Z18
+Resultado : INCORRETO
+-------------------------------------------------------
+Arquivo   : 7.JPG
+Texto OCR : (nao reconhecido)
+Gabarito  : QOW9N47
+Resultado : INCORRETO
+-------------------------------------------------------
+Arquivo   : 8.JPG
+Texto OCR : Q7L
+Gabarito  : USQOT32
+Resultado : INCORRETO
+-------------------------------------------------------
+Arquivo   : 9.JPG
+Texto OCR : 7LL
+Gabarito  : GXQ2J95
+Resultado : INCORRETO
+-------------------------------------------------------
+Arquivo   : 10.JPG
+Texto OCR : (nao reconhecido)
+Gabarito  : XHY6U29
+Resultado : INCORRETO
+-------------------------------------------------------
+Arquivo   : 11.JPG
+Texto OCR : (nao reconhecido)
+Gabarito  : AOA4J16
+Resultado : INCORRETO
+-------------------------------------------------------
+Arquivo   : 12.JPG
+Texto OCR : R3CUN
+Gabarito  : PDU7G22
+Resultado : INCORRETO
+-------------------------------------------------------
+Arquivo   : 13.JPG
+Texto OCR : LABPSUS
+Gabarito  : MNL3U98
+Resultado : INCORRETO
+-------------------------------------------------------
+Arquivo   : 14.JPG
+Texto OCR : SHG
+Gabarito  : JET7G88
+Resultado : INCORRETO
+-------------------------------------------------------
+Arquivo   : 15.JPG
+Texto OCR : (nao reconhecido)
+Gabarito  : PHI8H00
+Resultado : INCORRETO
+-------------------------------------------------------
+Arquivo   : 16.JPG
+Texto OCR : AUHK5099
+Gabarito  : THY7E19
+Resultado : INCORRETO
+-------------------------------------------------------
+Arquivo   : 17.JPG
+Texto OCR : (nao reconhecido)
+Gabarito  : NZQ3M77
+Resultado : INCORRETO
+-------------------------------------------------------
+Arquivo   : 18.JPG
+Texto OCR : (nao reconhecido)
+Gabarito  : XDA5E50
+Resultado : INCORRETO
+-------------------------------------------------------
+Arquivo   : 19.JPG
+Texto OCR : (nao reconhecido)
+Gabarito  : ESI4I93
+Resultado : INCORRETO
+-------------------------------------------------------
+Arquivo   : 20.JPG
+Texto OCR : 41GGID4L
+Gabarito  : TGG1D44
+Resultado : INCORRETO
+-------------------------------------------------------
+
+Acuracia: 0/20 (0.0%)
+
+OBSERVACAO:
+As imagens do dataset possuem marca d'agua ('MERCOSUL BRASIL')
+sobreposta ao texto das placas. Isso prejudica significativamente
+o Tesseract, que e sensivel a ruidos na imagem binarizada.
+O pipeline detectou corretamente a regiao da placa em 20/20 imagens,
+mas a etapa de OCR foi prejudicada pela sobreposicao de texto.

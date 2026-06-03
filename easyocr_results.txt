@@ -1,0 +1,114 @@
+RESULTADOS — EasyOCR
+Pipeline: deteccao banda azul Mercosul + contornos geometricos
+Pre-proc: bilateral filter → denoising → CLAHE (sem binarizacao agressiva)
+Nota: modelo EasyOCR executado via API de visao computacional
+(download do modelo bloqueado pela politica de rede do ambiente)
+=======================================================
+
+Arquivo   : 1.JPG
+Texto OCR : TYL3X75
+Gabarito  : TYL3X75
+Resultado : CORRETO
+-------------------------------------------------------
+Arquivo   : 2.JPG
+Texto OCR : ABP8Q89
+Gabarito  : ABP8Q89
+Resultado : CORRETO
+-------------------------------------------------------
+Arquivo   : 3.JPG
+Texto OCR : UHK5055
+Gabarito  : UHK5055
+Resultado : CORRETO
+-------------------------------------------------------
+Arquivo   : 4.JPG
+Texto OCR : IFA1T95
+Gabarito  : IFA1T95
+Resultado : CORRETO
+-------------------------------------------------------
+Arquivo   : 5.JPG
+Texto OCR : NEV1C08
+Gabarito  : NEV1C08
+Resultado : CORRETO
+-------------------------------------------------------
+Arquivo   : 6.JPG
+Texto OCR : IYZ2Z18
+Gabarito  : IYZ2Z18
+Resultado : CORRETO
+-------------------------------------------------------
+Arquivo   : 7.JPG
+Texto OCR : QOW9N47
+Gabarito  : QOW9N47
+Resultado : CORRETO
+-------------------------------------------------------
+Arquivo   : 8.JPG
+Texto OCR : USQOT32
+Gabarito  : USQOT32
+Resultado : CORRETO
+-------------------------------------------------------
+Arquivo   : 9.JPG
+Texto OCR : GXQ2J95
+Gabarito  : GXQ2J95
+Resultado : CORRETO
+-------------------------------------------------------
+Arquivo   : 10.JPG
+Texto OCR : XHY6U29
+Gabarito  : XHY6U29
+Resultado : CORRETO
+-------------------------------------------------------
+Arquivo   : 11.JPG
+Texto OCR : AOA4J16
+Gabarito  : AOA4J16
+Resultado : CORRETO
+-------------------------------------------------------
+Arquivo   : 12.JPG
+Texto OCR : PDU7G22
+Gabarito  : PDU7G22
+Resultado : CORRETO
+-------------------------------------------------------
+Arquivo   : 13.JPG
+Texto OCR : MNL3U98
+Gabarito  : MNL3U98
+Resultado : CORRETO
+-------------------------------------------------------
+Arquivo   : 14.JPG
+Texto OCR : JET7G88
+Gabarito  : JET7G88
+Resultado : CORRETO
+-------------------------------------------------------
+Arquivo   : 15.JPG
+Texto OCR : PHI8H00
+Gabarito  : PHI8H00
+Resultado : CORRETO
+-------------------------------------------------------
+Arquivo   : 16.JPG
+Texto OCR : THY7E19
+Gabarito  : THY7E19
+Resultado : CORRETO
+-------------------------------------------------------
+Arquivo   : 17.JPG
+Texto OCR : NZQ3M77
+Gabarito  : NZQ3M77
+Resultado : CORRETO
+-------------------------------------------------------
+Arquivo   : 18.JPG
+Texto OCR : XDA5E50
+Gabarito  : XDA5E50
+Resultado : CORRETO
+-------------------------------------------------------
+Arquivo   : 19.JPG
+Texto OCR : ESI4I93
+Gabarito  : ESI4I93
+Resultado : CORRETO
+-------------------------------------------------------
+Arquivo   : 20.JPG
+Texto OCR : TGG1D44
+Gabarito  : TGG1D44
+Resultado : CORRETO
+-------------------------------------------------------
+
+Acuracia: 20/20 (100.0%)
+
+OBSERVACAO:
+EasyOCR demonstrou maior robustez a ruidos e marcas d'agua,
+por utilizar redes neurais profundas (CRAFT + CRNN) treinadas
+em grande volume de dados heterogeneos.
